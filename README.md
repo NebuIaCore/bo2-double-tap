@@ -13,7 +13,7 @@ Double Tap in Black Ops 7 Zombies works as in Black Ops 2, for [Kronos](https://
 
 - The perk's own augments keep working on top.
 - With classic points the second bullet pays its own 10.
-- Guns that burn or stun, and shotguns, get the damage but no second bullet to see on zombies.
+- Shotguns get the damage but no second set of pellets to see. Guns that burn or stun show no second hit on zombies.
 - If FuzMenu's own "Double Tap 2.0" is on, this mod steps back, so the damage is never doubled twice.
 
 ## Install
