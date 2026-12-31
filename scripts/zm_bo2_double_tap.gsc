@@ -65,21 +65,6 @@ function bo2_dt_obtained( params )
     {
         self thread bo2_dt_second_bullets();
     }
-
-    // Once a match: the machine still shows Black Ops 7's text.
-    if ( !isdefined( self.bo2_dt_told ) )
-    {
-        self.bo2_dt_told = 1;
-
-        if ( isdefined( level.bo2_dt_hooked ) )
-        {
-            self iprintln( "Double Tap II: two bullets per shot, faster fire" );
-        }
-        else
-        {
-            self iprintln( "Double Tap II: faster fire only, this game version has no damage hook" );
-        }
-    }
 }
 
 // self = the player
